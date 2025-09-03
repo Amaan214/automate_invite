@@ -2,10 +2,15 @@ import random
 import pandas as pd
 import datetime as dt
 import smtplib
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
 PLACEHOLDER = "[NAME]"
 
-me_email = "mnakhtar81@gmail.com"
-passwd = "ujtf cyxf wijr krkp"
+me_email = os.getenv("EMAIL")
+passwd = os.getenv("PASSWORD")
 
 now = dt.datetime.now()
 b_month = now.month
